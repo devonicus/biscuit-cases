@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-11-18",
+  "updated": "2026-12-16",
   "cases": [
     {
       "number": 7,
@@ -41,6 +41,30 @@
       "freeFrom": "2026-12-29",
       "pack": "case-11/pack.json",
       "bytes": 1182375
+    },
+    {
+      "number": 12,
+      "title": "The Figurehead",
+      "clubFrom": "2026-12-29",
+      "freeFrom": "2027-01-05",
+      "pack": "case-12/pack.json",
+      "bytes": 1009349
+    },
+    {
+      "number": 13,
+      "title": "The Prize Rhubarb",
+      "clubFrom": "2027-01-05",
+      "freeFrom": "2027-01-12",
+      "pack": "case-13/pack.json",
+      "bytes": 1055228
+    },
+    {
+      "number": 14,
+      "title": "The Last Chapter",
+      "clubFrom": "2027-01-12",
+      "freeFrom": "2027-01-19",
+      "pack": "case-14/pack.json",
+      "bytes": 1168965
     }
   ]
 }
