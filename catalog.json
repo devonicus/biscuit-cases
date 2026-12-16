@@ -145,6 +145,46 @@
       "freeFrom": "2027-03-30",
       "pack": "case-24/pack.json",
       "bytes": 1121435
+    },
+    {
+      "number": 25,
+      "title": "The April Fool's Hunt",
+      "clubFrom": "2027-03-30",
+      "freeFrom": "2027-04-06",
+      "pack": "case-25/pack.json",
+      "bytes": 1052825
+    },
+    {
+      "number": 26,
+      "title": "The Big Drum",
+      "clubFrom": "2027-04-06",
+      "freeFrom": "2027-04-13",
+      "pack": "case-26/pack.json",
+      "bytes": 947799
+    },
+    {
+      "number": 27,
+      "title": "The Sail Loft Key",
+      "clubFrom": "2027-04-13",
+      "freeFrom": "2027-04-20",
+      "pack": "case-27/pack.json",
+      "bytes": 1099648
+    },
+    {
+      "number": 28,
+      "title": "The Lifeboat Log",
+      "clubFrom": "2027-04-20",
+      "freeFrom": "2027-04-27",
+      "pack": "case-28/pack.json",
+      "bytes": 1086691
+    },
+    {
+      "number": 29,
+      "title": "The First Edition",
+      "clubFrom": "2027-04-27",
+      "freeFrom": "2027-05-04",
+      "pack": "case-29/pack.json",
+      "bytes": 1142255
     }
   ]
 }
