@@ -89,6 +89,62 @@
       "freeFrom": "2027-02-09",
       "pack": "case-17/pack.json",
       "bytes": 1063916
+    },
+    {
+      "number": 18,
+      "title": "The Pancake Prize",
+      "clubFrom": "2027-02-09",
+      "freeFrom": "2027-02-16",
+      "pack": "case-18/pack.json",
+      "bytes": 1133857
+    },
+    {
+      "number": 19,
+      "title": "The School Bell Map",
+      "clubFrom": "2027-02-16",
+      "freeFrom": "2027-02-23",
+      "pack": "case-19/pack.json",
+      "bytes": 998470
+    },
+    {
+      "number": 20,
+      "title": "The Stopped Sundial",
+      "clubFrom": "2027-02-23",
+      "freeFrom": "2027-03-02",
+      "pack": "case-20/pack.json",
+      "bytes": 1111330
+    },
+    {
+      "number": 21,
+      "title": "The Ghost Light",
+      "clubFrom": "2027-03-02",
+      "freeFrom": "2027-03-09",
+      "pack": "case-21/pack.json",
+      "bytes": 1126590
+    },
+    {
+      "number": 22,
+      "title": "The Auction Catalogue",
+      "clubFrom": "2027-03-09",
+      "freeFrom": "2027-03-16",
+      "pack": "case-22/pack.json",
+      "bytes": 1153032
+    },
+    {
+      "number": 23,
+      "title": "The Front Page",
+      "clubFrom": "2027-03-16",
+      "freeFrom": "2027-03-23",
+      "pack": "case-23/pack.json",
+      "bytes": 1117352
+    },
+    {
+      "number": 24,
+      "title": "The Golden Egg",
+      "clubFrom": "2027-03-23",
+      "freeFrom": "2027-03-30",
+      "pack": "case-24/pack.json",
+      "bytes": 1121435
     }
   ]
 }
