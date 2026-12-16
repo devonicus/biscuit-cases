@@ -65,6 +65,30 @@
       "freeFrom": "2027-01-19",
       "pack": "case-14/pack.json",
       "bytes": 1168965
+    },
+    {
+      "number": 15,
+      "title": "The Regatta Pennant",
+      "clubFrom": "2027-01-19",
+      "freeFrom": "2027-01-26",
+      "pack": "case-15/pack.json",
+      "bytes": 1099747
+    },
+    {
+      "number": 16,
+      "title": "The Winter Swim Cup",
+      "clubFrom": "2027-01-26",
+      "freeFrom": "2027-02-02",
+      "pack": "case-16/pack.json",
+      "bytes": 1066639
+    },
+    {
+      "number": 17,
+      "title": "The Lantern Walk",
+      "clubFrom": "2027-02-02",
+      "freeFrom": "2027-02-09",
+      "pack": "case-17/pack.json",
+      "bytes": 1063916
     }
   ]
 }
